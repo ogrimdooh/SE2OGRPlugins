@@ -10,7 +10,7 @@ using Keen.Game2.Simulation.GameSystems.Encounters;
 using Keen.Game2.Simulation.GameSystems.GPS;
 using Keen.Game2.Simulation.GameSystems.Ownership;
 using Keen.Game2.Simulation.GameSystems.Player;
-using Keen.Game2.Simulation.GameSystems.Sun;
+using Keen.Game2.Simulation.WorldObjects.CubeGrids.Damage;
 using Keen.Game2.Simulation.WorldObjects.CubeBlocks;
 using Keen.Game2.Simulation.WorldObjects.CubeGrids;
 using Keen.VRage.Core.Game.Components;
@@ -39,6 +39,9 @@ namespace SE2NeedThatGridPlugin.Patches
     {
 
         public static Session CURRENT_SESSION;
+        public static Session CURRENT_SERVER_SESSION;
+
+        public static bool nextIsClient = false;
 
         public static ClientPlayersSessionComponent? GetPlayersSessionComponent()
         {
@@ -72,7 +75,12 @@ namespace SE2NeedThatGridPlugin.Patches
         }
 
         public static bool DoRemoveAllUnusedGrids()
-        {
+        {            
+            if (CURRENT_SERVER_SESSION == null)
+            {
+                Log.Default.Info($"[{Plugin.Name}] SessionMarshalPatch DoGetAllNearGrids : Fail - CURRENT_SERVER_SESSION is null.");
+                return false;
+            }
             if (CURRENT_SESSION == null)
             {
                 Log.Default.Info($"[{Plugin.Name}] SessionMarshalPatch DoGetAllNearGrids : Fail - CURRENT_SESSION is null.");
@@ -91,7 +99,7 @@ namespace SE2NeedThatGridPlugin.Patches
                 return false;
             }
 
-            var grids = CURRENT_SESSION.GetEntitiesOfType<CubeGridComponent>();
+            var grids = CURRENT_SERVER_SESSION.GetEntitiesOfType<CubeGridComponent>();
 
             foreach (var entity in grids)
             {
@@ -109,8 +117,9 @@ namespace SE2NeedThatGridPlugin.Patches
 
                     if (total < 100)
                     {
-                        CURRENT_SESSION.RemoveEntityFromScene(entity);
                         Log.Default.Info($"[{Plugin.Name}] SessionMarshalPatch DoRemoveAllUnusedGrids : Remove : {grid.DisplayName}.");
+
+                        CURRENT_SERVER_SESSION.MarkEntityForClose(entity);
                     }
 
                 }
@@ -289,8 +298,16 @@ namespace SE2NeedThatGridPlugin.Patches
             {
                 Log.Default.Info($"[{Plugin.Name}] SessionMarshalPatch MyPostfix : session is not null.");
 
-                CURRENT_SESSION = session;
-
+                if (nextIsClient)
+                {
+                    CURRENT_SESSION = session;
+                    nextIsClient = false;
+                } 
+                else
+                {
+                    CURRENT_SERVER_SESSION = session;
+                    nextIsClient = true;
+                }
             } 
             else
             {
