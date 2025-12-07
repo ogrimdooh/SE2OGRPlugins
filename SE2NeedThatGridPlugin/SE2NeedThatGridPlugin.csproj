@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Avalonia.Base">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\Avalonia.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Controls">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\Avalonia.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Diagnostics">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\Avalonia.Diagnostics.dll</HintPath>
+    </Reference>
+    <Reference Include="Game2.Simulation">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\Game2.Simulation.dll</HintPath>
+    </Reference>
+    <Reference Include="Game2.Client">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\Game2.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Game2.Game">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\Game2.Game.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.Audio">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.Audio.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.Client">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.Core">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.Input">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.Input.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.Core.Game">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.Core.Game.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.DCS">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.DCS.dll</HintPath>
+    </Reference>
+    <Reference Include="VRage.Library">
+      <HintPath>D:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\VRage.Library.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SE2GPSPlugin", "SE2GPSPlugin\SE2GPSPlugin.csproj", "{E103DAE1-BE54-4334-9F12-2B699D54AAD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SE2NeedThatGridPlugin", "SE2NeedThatGridPlugin\SE2NeedThatGridPlugin.csproj", "{079C5751-EABA-4401-B906-F3E65C9EB58D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SE2MoreAsteroidsPlugin", "SE2MoreAsteroidsPlugin\SE2MoreAsteroidsPlugin.csproj", "{40C9F323-5B43-4A02-80DA-BF3754879AD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E103DAE1-BE54-4334-9F12-2B699D54AAD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E103DAE1-BE54-4334-9F12-2B699D54AAD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E103DAE1-BE54-4334-9F12-2B699D54AAD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E103DAE1-BE54-4334-9F12-2B699D54AAD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{079C5751-EABA-4401-B906-F3E65C9EB58D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{079C5751-EABA-4401-B906-F3E65C9EB58D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{079C5751-EABA-4401-B906-F3E65C9EB58D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{079C5751-EABA-4401-B906-F3E65C9EB58D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40C9F323-5B43-4A02-80DA-BF3754879AD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40C9F323-5B43-4A02-80DA-BF3754879AD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40C9F323-5B43-4A02-80DA-BF3754879AD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40C9F323-5B43-4A02-80DA-BF3754879AD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B65404B3-8F25-4E00-B667-B56BD8EB11EE}
+	EndGlobalSection
+EndGlobal
